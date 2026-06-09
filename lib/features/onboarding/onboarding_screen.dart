@@ -4,6 +4,7 @@ import 'package:shynaiy/core/theme/app_colors.dart';
 import 'package:shynaiy/core/theme/app_text_styles.dart';
 import 'package:shynaiy/features/onboarding/constants.dart';
 import 'package:shynaiy/features/onboarding/widgets/onb_card.dart';
+import 'package:shynaiy/l10n/app_localizations.dart';
 import 'package:shynaiy/router/app_router.dart';
 import 'package:shynaiy/shared/widgets/wordmark.dart';
 
@@ -51,7 +52,9 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   @override
   Widget build(BuildContext context) {
     final tt   = AppTextStyles.textTheme;
-    final last = _i == kOnboardingSlides.length - 1;
+    final l    = AppLocalizations.of(context)!;
+    final slides = onboardingSlides(l);
+    final last = _i == slides.length - 1;
 
     return Scaffold(
       backgroundColor: AppColors.bgDark,
@@ -82,7 +85,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                       GestureDetector(
                         onTap: _done,
                         child: Text(
-                          'Skip',
+                          l.onbSkip,
                           style: AppTextStyles.label0.copyWith(
                             fontWeight: FontWeight.w700,
                             color: AppColors.ink3Dark,
@@ -114,7 +117,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                     child: Column(
                       children: [
                         Text(
-                          kOnboardingSlides[_i].title,
+                          slides[_i].title,
                           textAlign: TextAlign.center,
                           style: tt.headlineSmall!.copyWith(
                             color: AppColors.inkDark,
@@ -124,7 +127,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                         ),
                         const SizedBox(height: 12),
                         Text(
-                          kOnboardingSlides[_i].subtitle,
+                          slides[_i].subtitle,
                           textAlign: TextAlign.center,
                           style: tt.bodyMedium!.copyWith(
                             fontWeight: FontWeight.w500,
@@ -142,7 +145,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                   padding: const EdgeInsets.symmetric(vertical: 22),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
-                    children: List.generate(kOnboardingSlides.length, (k) {
+                    children: List.generate(slides.length, (k) {
                       final on = k == _i;
                       return GestureDetector(
                         onTap: () => _go(k),
@@ -177,7 +180,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                           .copyWith(color: AppColors.accentInkDark),
                     ),
                     onPressed: last ? _done : () => _go(_i + 1),
-                    child: Text(last ? 'Get started' : 'Next'),
+                    child: Text(last ? l.onbGetStarted : l.onbNext),
                   ),
                 ),
               ],

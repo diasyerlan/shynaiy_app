@@ -1,0 +1,33 @@
+{
+  "@@locale": "kk",
+
+  "splashTagline": "Нақты сәттер. Сүзгісіз.",
+
+  "onbSkip": "Өткізу",
+  "onbNext": "Келесі",
+  "onbGetStarted": "Бастау",
+
+  "onbSlide1Title": "Сәтті ұста",
+  "onbSlide1Sub": "Екі камерамен — артқы + алдыңғы — бір түймемен нақты уақытты бөлісіңіз.",
+
+  "onbSlide2Title": "Сүзгісіз, тек сен",
+  "onbSlide2Sub": "Өңделмеген сәттер. Достарың күнде нағыз сені көреді.",
+
+  "onbSlide3Title": "Хабардар болыңыз",
+  "onbSlide3Sub": "Достарыңыздың қазір не істеп жатқанын біліңіз — кеше немесе өткен аптада емес.",
+
+  "authTagline": "Нақты сәттер.\nСүзгісіз.",
+
+  "authContinueApple": "Apple арқылы жалғастыру",
+  "authContinueGoogle": "Google арқылы жалғастыру",
+  "authOr": "немесе",
+  "authContinueEmail": "Email арқылы жалғастыру",
+
+  "authSignIn": "Кіру",
+  "authSignInPrompt": "Жалғастыру үшін email мен құпиясөзіңізді енгізіңіз.",
+  "authEmail": "Email",
+  "authEmailHint": "you@example.com",
+  "authPassword": "Құпиясөз",
+  "authContinue": "Жалғастыру",
+  "authTerms": "Жалғастыру арқылы Қызмет шарттары мен Құпиялылық саясатына келісесіз."
+}

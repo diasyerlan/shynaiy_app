@@ -2,6 +2,7 @@ import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:shynaiy/core/theme/app_colors.dart';
 import 'package:shynaiy/core/theme/app_text_styles.dart';
+import 'package:shynaiy/l10n/app_localizations.dart';
 import 'package:shynaiy/router/app_router.dart';
 import 'package:shynaiy/shared/widgets/wordmark.dart';
 
@@ -72,6 +73,7 @@ class _MainView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context)!;
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(26, 10, 26, 32),
@@ -87,7 +89,7 @@ class _MainView extends StatelessWidget {
                   SizedBox(
                     width: 260,
                     child: Text(
-                      'Real moments.\nNo filters.',
+                      l.authTagline,
                       textAlign: TextAlign.center,
                       style: AppTextStyles.body0.copyWith(
                       fontWeight: FontWeight.w600,
@@ -108,7 +110,7 @@ class _MainView extends StatelessWidget {
                   backgroundColor: Colors.white,
                   foregroundColor: Colors.black,
                   icon: const Icon(Icons.apple, size: 20, color: Colors.black),
-                  label: 'Continue with Apple',
+                  label: l.authContinueApple,
                 ),
                 const SizedBox(height: 12),
                 _AuthButton(
@@ -116,7 +118,7 @@ class _MainView extends StatelessWidget {
                   backgroundColor: Colors.white,
                   foregroundColor: const Color(0xFF1F1F1F),
                   icon: const _GoogleG(),
-                  label: 'Continue with Google',
+                  label: l.authContinueGoogle,
                 ),
                 const SizedBox(height: 12),
 
@@ -131,7 +133,7 @@ class _MainView extends StatelessWidget {
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 14),
                       child: Text(
-                        'or',
+                        l.authOr,
                         style: AppTextStyles.label2
                             .copyWith(color: AppColors.ink3Dark),
                       ),
@@ -152,10 +154,10 @@ class _MainView extends StatelessWidget {
                   border: Border.all(color: AppColors.hairlineDark),
                   icon: const Icon(Icons.mail_outline,
                       size: 20, color: AppColors.inkDark),
-                  label: 'Continue with Email',
+                  label: l.authContinueEmail,
                 ),
                 const SizedBox(height: 8),
-                const _Terms(),
+                _Terms(l: l),
               ],
             ),
           ],
@@ -180,6 +182,7 @@ class _EmailView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tt = AppTextStyles.textTheme;
+    final l = AppLocalizations.of(context)!;
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(26, 10, 26, 32),
@@ -210,7 +213,7 @@ class _EmailView extends StatelessWidget {
                   children: [
                     const SizedBox(height: 18),
                     Text(
-                      'Sign in',
+                      l.authSignIn,
                       style: tt.headlineMedium!.copyWith(
                         color: AppColors.inkDark,
                         letterSpacing: -0.78,
@@ -218,7 +221,7 @@ class _EmailView extends StatelessWidget {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      'Enter your email and password to continue.',
+                      l.authSignInPrompt,
                       style: tt.bodyMedium!.copyWith(
                         fontWeight: FontWeight.w500,
                         color: AppColors.ink2Dark,
@@ -226,19 +229,19 @@ class _EmailView extends StatelessWidget {
                     ),
                     const SizedBox(height: 26),
 
-                    _FieldLabel('Email'),
+                    _FieldLabel(l.authEmail),
                     const SizedBox(height: 8),
                     _AuthField(
                       controller: emailCtrl,
                       icon: const Icon(Icons.mail_outline,
                           size: 18, color: AppColors.ink3Dark),
-                      hintText: 'you@example.com',
+                      hintText: l.authEmailHint,
                       keyboardType: TextInputType.emailAddress,
                       autofocus: true,
                     ),
                     const SizedBox(height: 20),
 
-                    _FieldLabel('Password'),
+                    _FieldLabel(l.authPassword),
                     const SizedBox(height: 8),
                     _AuthField(
                       controller: passCtrl,
@@ -268,10 +271,10 @@ class _EmailView extends StatelessWidget {
                           .copyWith(color: AppColors.accentInkDark),
                     ),
                     onPressed: onContinue,
-                    child: const Text('Continue'),
+                    child: Text(l.authContinue),
                   ),
                 ),
-                const _Terms(),
+                _Terms(l: l),
               ],
             ),
           ],
@@ -451,13 +454,14 @@ class _GooglePainter extends CustomPainter {
 }
 
 class _Terms extends StatelessWidget {
-  const _Terms();
+  const _Terms({required this.l});
+  final AppLocalizations l;
 
   @override
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.only(top: 8),
         child: Text(
-          'By continuing you agree to our Terms of Service and Privacy Policy.',
+          l.authTerms,
           textAlign: TextAlign.center,
           style: AppTextStyles.textTheme.labelSmall!.copyWith(
             fontSize: 11.5,

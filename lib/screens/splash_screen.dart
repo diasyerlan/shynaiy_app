@@ -3,15 +3,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:shynaiy/core/theme/app_colors.dart';
 import 'package:shynaiy/core/theme/app_text_styles.dart';
+import 'package:shynaiy/l10n/app_localizations.dart';
 import 'package:shynaiy/router/app_router.dart';
 import 'package:shynaiy/shared/widgets/wordmark.dart';
 
 @RoutePage()
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({super.key, this.subtitle = 'Real moments. No filters.'});
+  const SplashScreen({super.key});
 
-  /// Shown under the logo — maps to `t.authTag` from the web version.
-  final String subtitle;
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -122,24 +121,22 @@ class _SplashScreenState extends State<SplashScreen>
                         fontWeight: FontWeight.w800,
                       ),
                     ),
-                    if (widget.subtitle.isNotEmpty) ...[
-                      const SizedBox(height: 12),
-                      _risen(
-                        _tagY,
-                        _tagFade,
-                        SizedBox(
-                          width: 230,
-                          child: Text(
-                            widget.subtitle,
-                            textAlign: TextAlign.center,
-                            style: AppTextStyles.textTheme.bodySmall!.copyWith(
-                              color: AppColors.ink3Dark,
-                              height: 1.4,
-                            ),
+                    const SizedBox(height: 12),
+                    _risen(
+                      _tagY,
+                      _tagFade,
+                      SizedBox(
+                        width: 230,
+                        child: Text(
+                          AppLocalizations.of(context)!.splashTagline,
+                          textAlign: TextAlign.center,
+                          style: AppTextStyles.textTheme.bodySmall!.copyWith(
+                            color: AppColors.ink3Dark,
+                            height: 1.4,
                           ),
                         ),
                       ),
-                    ],
+                    ),
                   ],
                 ),
               ),

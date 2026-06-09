@@ -1,0 +1,66 @@
+{
+  "@@locale": "en",
+
+  "splashTagline": "Real moments. No filters.",
+  "@splashTagline": { "description": "Splash screen tagline" },
+
+  "onbSkip": "Skip",
+  "@onbSkip": { "description": "Onboarding skip button" },
+
+  "onbNext": "Next",
+  "@onbNext": { "description": "Onboarding next button" },
+
+  "onbGetStarted": "Get started",
+  "@onbGetStarted": { "description": "Onboarding final CTA" },
+
+  "onbSlide1Title": "Catch the moment",
+  "@onbSlide1Title": {},
+  "onbSlide1Sub": "Share your real-time world with a dual-shot — background + selfie in one tap.",
+  "@onbSlide1Sub": {},
+
+  "onbSlide2Title": "No filters, just you",
+  "@onbSlide2Title": {},
+  "onbSlide2Sub": "Raw, unedited moments. Your friends see the real you, every single day.",
+  "@onbSlide2Sub": {},
+
+  "onbSlide3Title": "Stay in the loop",
+  "@onbSlide3Title": {},
+  "onbSlide3Sub": "See what your crew is up to right now — not yesterday, not last week.",
+  "@onbSlide3Sub": {},
+
+  "authTagline": "Real moments.\nNo filters.",
+  "@authTagline": { "description": "Auth screen hero tagline" },
+
+  "authContinueApple": "Continue with Apple",
+  "@authContinueApple": {},
+
+  "authContinueGoogle": "Continue with Google",
+  "@authContinueGoogle": {},
+
+  "authOr": "or",
+  "@authOr": {},
+
+  "authContinueEmail": "Continue with Email",
+  "@authContinueEmail": {},
+
+  "authSignIn": "Sign in",
+  "@authSignIn": {},
+
+  "authSignInPrompt": "Enter your email and password to continue.",
+  "@authSignInPrompt": {},
+
+  "authEmail": "Email",
+  "@authEmail": {},
+
+  "authEmailHint": "you@example.com",
+  "@authEmailHint": {},
+
+  "authPassword": "Password",
+  "@authPassword": {},
+
+  "authContinue": "Continue",
+  "@authContinue": {},
+
+  "authTerms": "By continuing you agree to our Terms of Service and Privacy Policy.",
+  "@authTerms": {}
+}

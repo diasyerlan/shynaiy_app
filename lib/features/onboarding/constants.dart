@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:shynaiy/core/theme/app_colors.dart';
+import 'package:shynaiy/l10n/app_localizations.dart';
 
 class OnboardingSlide {
   const OnboardingSlide(this.title, this.subtitle);
@@ -7,19 +8,10 @@ class OnboardingSlide {
   final String subtitle;
 }
 
-const List<OnboardingSlide> kOnboardingSlides = [
-  OnboardingSlide(
-    'Catch the moment',
-    'Share your real-time world with a dual-shot — background + selfie in one tap.',
-  ),
-  OnboardingSlide(
-    'No filters, just you',
-    'Raw, unedited moments. Your friends see the real you, every single day.',
-  ),
-  OnboardingSlide(
-    'Stay in the loop',
-    'See what your crew is up to right now — not yesterday, not last week.',
-  ),
+List<OnboardingSlide> onboardingSlides(AppLocalizations l) => [
+  OnboardingSlide(l.onbSlide1Title, l.onbSlide1Sub),
+  OnboardingSlide(l.onbSlide2Title, l.onbSlide2Sub),
+  OnboardingSlide(l.onbSlide3Title, l.onbSlide3Sub),
 ];
 
 /// Time chip labels, one per slide.

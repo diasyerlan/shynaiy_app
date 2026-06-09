@@ -1,0 +1,33 @@
+{
+  "@@locale": "ru",
+
+  "splashTagline": "Настоящие моменты. Без фильтров.",
+
+  "onbSkip": "Пропустить",
+  "onbNext": "Далее",
+  "onbGetStarted": "Начать",
+
+  "onbSlide1Title": "Поймай момент",
+  "onbSlide1Sub": "Делись своим миром в реальном времени — двойной снимок: фон и селфи в одно касание.",
+
+  "onbSlide2Title": "Без фильтров, просто ты",
+  "onbSlide2Sub": "Необработанные моменты. Друзья видят настоящего тебя каждый день.",
+
+  "onbSlide3Title": "Будь в курсе",
+  "onbSlide3Sub": "Смотри, что делают друзья прямо сейчас — не вчера, не на прошлой неделе.",
+
+  "authTagline": "Настоящие моменты.\nБез фильтров.",
+
+  "authContinueApple": "Войти через Apple",
+  "authContinueGoogle": "Войти через Google",
+  "authOr": "или",
+  "authContinueEmail": "Войти через Email",
+
+  "authSignIn": "Войти",
+  "authSignInPrompt": "Введите email и пароль для продолжения.",
+  "authEmail": "Email",
+  "authEmailHint": "you@example.com",
+  "authPassword": "Пароль",
+  "authContinue": "Продолжить",
+  "authTerms": "Продолжая, вы соглашаетесь с Условиями использования и Политикой конфиденциальности."
+}
