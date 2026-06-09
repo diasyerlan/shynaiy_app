@@ -30,6 +30,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
 
   cupertino_icons: ^1.0.8
   firebase_core: ^4.10.0
@@ -54,6 +57,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   auto_route_generator: ^10.0.0
   build_runner: ^2.4.0
+  flutter_launcher_icons: ^0.14.3
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -85,3 +89,10 @@ flutter_native_splash:
     color: "#16130E"
     icon_background_color: "#16130E"
   web: false
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/app-icon-dark.png"
+  adaptive_icon_background: "#16130E"
+  adaptive_icon_foreground: "assets/logo/app-icon-dark.png"
